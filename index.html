@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://accounts.google.com/gsi/style; font-src 'self' data: blob: https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.googleapis.com https://raw.githubusercontent.com https://accounts.google.com; frame-src https://accounts.google.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self' https://accounts.google.com">
+<script src="early.js?v=77"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>הכסף שלי</title>
+<meta name="description" content="ניהול הכנסות והוצאות לבית: חלוקת משכורת לקטגוריות, תקציב, התראות חריגה ויעד חיסכון. הנתונים נשמרים אצלך ובגיליון שלך.">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#067a46">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192-2.png">
+<link rel="apple-touch-icon" href="apple-touch-icon-2.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="הכסף שלי">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Rubik:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=77">
+<script src="compat.js?v=77"></script>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<div class="bgfx" id="bgfx" aria-hidden="true"><div class="bgl"></div><div class="bgl"></div><div class="bgveil"></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+  <symbol id="i-pie" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15 3.5A8.5 8.5 0 0 1 20.5 9H15z"/></symbol>
+  <symbol id="i-import" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v3h16v-3"/></symbol>
+  <symbol id="i-sync" viewBox="0 0 24 24"><path d="M20 4v5h-5M4 20v-5h5"/><path d="M19.5 9A8 8 0 0 0 5 7.5M4.5 15A8 8 0 0 0 19 16.5"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 8h18v12H3zM5 8l2-4h10l2 4M10 13h4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v12H4z"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M3 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 7l12-3v3"/><path d="M16 13h.01"/></symbol>
+  <symbol id="i-r" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-l" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.5h.01"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+  <symbol id="i-img" viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 5l12 7-12 7z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M20 4L3 11l7 3 3 7z"/><path d="M10 14l10-10"/></symbol>
+  <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 4h14v12l-4 4H5z"/><path d="M15 20v-4h4M8 9h8M8 13h5"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+  <symbol id="i-repeat" viewBox="0 0 24 24"><path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></symbol>
+  <symbol id="i-sheet" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 10h16M4 15h16M10 4v16"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+  <symbol id="i-filter" viewBox="0 0 24 24"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+</defs></svg>
+
+<aside class="drawer" id="drawer" aria-label="תפריט">
+  <div class="dtop">
+    <a class="avatar" href="#settings" id="dAvatar" aria-label="פרופיל"><img alt="" hidden><span>₪</span></a>
+    <div class="who"><b id="hhName">הכסף שלי</b><small id="dSync">שמור במכשיר הזה</small></div>
+    <button class="icon dclose" id="dClose" aria-label="סגירת התפריט"><svg class="ic"><use href="#i-x"/></svg></button>
+  </div>
+  <nav class="menu" aria-label="ניווט">
+    <p class="mlab" id="navDay">יום יום</p>
+    <div role="group" aria-labelledby="navDay">
+      <a href="#home" data-nav="home"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg>סקירה</a>
+      <a href="#tx" data-nav="tx"><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg>תנועות</a>
+      <a href="#budget" data-nav="budget"><svg class="ic" aria-hidden="true"><use href="#i-pie"/></svg>תקציב</a>
+    </div>
+    <p class="mlab" id="navMore">כשצריך</p>
+    <div role="group" aria-labelledby="navMore">
+      <a href="#reports" data-nav="reports"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg>דוחות ומגמות</a>
+      <a href="#bank" data-nav="bank"><svg class="ic" aria-hidden="true"><use href="#i-wallet"/></svg>בנק וכרטיס</a>
+      <a href="#sync" data-nav="sync"><svg class="ic" aria-hidden="true"><use href="#i-sync"/></svg>סנכרון</a>
+      <a href="#msgs" data-nav="msgs"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>הודעות<b class="cnt" data-unread hidden></b></a>
+      <a href="#import" data-nav="import"><svg class="ic" aria-hidden="true"><use href="#i-import"/></svg>ייבוא</a>
+      <a href="#docs" data-nav="docs"><svg class="ic" aria-hidden="true"><use href="#i-note"/></svg>קבלות ללקוחות</a>
+    </div>
+    <hr>
+    <a href="#settings" data-nav="settings"><svg class="ic" aria-hidden="true"><use href="#i-gear"/></svg>הגדרות<span class="mbadge" id="mSync"></span><b class="cnt" data-unread hidden></b></a>
+  </nav>
+  <p class="dnote">הנתונים נשארים אצלך. גיבוי ותמונות נמצאים בהגדרות.</p>
+</aside>
+<div class="scrim" id="scrim" hidden></div>
+<div class="scrim2" id="scrim2" hidden></div>
+
+<div class="main" id="main">
+  <header class="appbar">
+    <button class="icon" id="menuBtn" aria-label="פתיחת התפריט" aria-controls="drawer" aria-expanded="false"><svg class="ic"><use href="#i-menu"/></svg></button>
+    <h1 id="vTitle">סקירה</h1>
+    <div class="mnav" id="mnav">
+      <button class="icon" id="prev" aria-label="החודש הקודם"><svg class="ic"><use href="#i-r"/></svg></button>
+      <button class="ml" id="mlabel" title="חזרה לחודש הנוכחי"></button>
+      <button class="icon" id="next" aria-label="החודש הבא"><svg class="ic"><use href="#i-l"/></svg></button>
+    </div>
+    <a class="sdot" id="sdot" href="#sync" aria-label="מצב סנכרון"></a>
+  </header>
+
+  <section class="view" data-view="home">
+    <div class="hero" id="hero"><div class="herobg" id="herobg" aria-hidden="true"><div class="bgl"></div><div class="bgl"></div></div><div class="in">
+      <a class="hname" id="hName" href="#settings"></a>
+      <p class="big" id="big"></p>
+      <p class="sub" id="sub"></p>
+      <p class="fc" id="fc" hidden></p>
+      <div class="figs" id="figs"></div>
+      <div class="acts">
+        <button class="btn pri" data-act="salary">משכורת וחלוקה</button>
+        <button class="btn" data-act="exp">+ הוצאה</button>
+        <button class="btn" data-act="inc">+ הכנסה</button>
+      </div>
+    </div></div>
+    <div class="pad grid2">
+      <a class="card span2 ibban" id="ibBan" href="#bank" hidden></a>
+      <div class="note span2" id="noteHome" hidden><span>אלה נתוני דוגמה כדי לראות איך זה עובד. אפשר לערוך אותם או להתחיל מאפס.</span><button class="btn sm" data-act="fresh">התחל טבלה ריקה</button></div>
+      <div class="card span2" id="homeInbox" hidden></div>
+      <div class="card msgcard" id="homeMsg" hidden></div>
+      <div class="card albumcard" id="homeAlbum" hidden></div>
+      <div class="card" id="homeFc" hidden></div>
+      <div class="card" id="homeCard" hidden></div>
+      <div class="card" id="alerts">
+        <div class="ch"><h2>התראות</h2><a href="#settings" data-sopen="s-goal" class="lnk">הגדרות</a></div>
+        <ul class="al" id="alList"></ul>
+      </div>
+      <div class="card">
+        <div class="ch"><h2>יעד חיסכון</h2><a href="#settings" data-sopen="s-goal" class="lnk">שינוי היעד</a></div>
+        <div class="gnum"><b id="gSaved"></b><span id="gOf"></span></div>
+        <div class="gtr" id="gTr" role="img"><b id="gBar"></b><i id="gPot"></i></div>
+        <p class="gnote" id="gFlow"></p>
+        <p class="gnote" id="gNote"></p>
+        <button type="button" class="btn solid sm" id="gSave" hidden>רשמתי העברה</button>
+        <div class="ghist" id="gHist"></div>
+      </div>
+      <div class="card span2">
+        <div class="ch"><h2>לאן הולך הכסף</h2><a href="#budget" class="lnk">העוגה המלאה</a></div>
+        <p class="hint" id="catHint"></p>
+        <div class="piewrap" id="cats">
+          <div class="piebox">
+            <svg id="homePie" class="pie" viewBox="0 0 200 200" aria-hidden="true"></svg>
+            <div class="piecen" id="homePieCen" aria-hidden="true"></div>
+          </div>
+          <ul class="pielist" id="homePieList"></ul>
+        </div>
+      </div>
+      <div class="card" id="homeChart" hidden>
+        <h2>חצי שנה אחורה</h2>
+        <p class="hint">הכנסות מול הוצאות. לחיצה על חודש פותחת אותו.</p>
+        <div class="legend"><span><i class="sw" style="background:var(--inc)"></i>הכנסות</span><span><i class="sw" style="background:var(--ink)"></i>הוצאות</span></div>
+        <div class="fig"><svg id="chart" role="img" aria-label="הכנסות והוצאות בששת החודשים האחרונים"></svg></div>
+      </div>
+      <div class="card span2">
+        <div class="ch"><h2>תנועות אחרונות</h2><a href="#tx" class="lnk">לכל התנועות</a></div>
+        <div id="recent"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" data-view="tx" hidden>
+    <div class="pad">
+      <div class="note" id="noteTx" hidden style="margin-bottom:12px"><span>אלה נתוני דוגמה. כל שינוי שתעשה בהם יישמר.</span><button class="btn sm" data-act="fresh">התחל טבלה ריקה</button></div>
+      <div class="tbar">
+        <input class="field" type="search" id="q" placeholder="חיפוש בתיאור, הערה, קטגוריה או סכום" aria-label="חיפוש">
+        <button class="btn" id="filtBtn" aria-expanded="false" aria-controls="filtP"><svg class="ic"><use href="#i-filter"/></svg><span>סינון</span><b class="cnt" id="filtN" hidden></b></button>
+        <div class="seg" id="modeSeg"><button data-v="list" aria-pressed="true">רשימה</button><button data-v="grid" aria-pressed="false">גיליון</button></div>
+      </div>
+      <div class="card filtp" id="filtP" hidden>
+        <div class="lbl">מה להציג</div>
+        <div class="seg wrap" id="typeF"><button data-v="all" aria-pressed="true">הכול</button><button data-v="exp" aria-pressed="false">הוצאות</button><button data-v="inc" aria-pressed="false">הכנסות</button><button data-v="ref" aria-pressed="false">זיכויים</button><button data-v="int" aria-pressed="false">העברות פנימיות</button><button data-v="rv" aria-pressed="false">לבדיקה</button><button data-v="sp" aria-pressed="false">חלוקה עם חברים</button></div>
+        <div class="lbl" style="margin-top:12px">תקופה</div>
+        <div class="seg" id="scope"><button data-v="month" aria-pressed="true">החודש שנבחר</button><button data-v="all" aria-pressed="false">הכול</button></div>
+        <div class="row2" style="margin-top:12px">
+          <label>קטגוריה<select class="field" id="catF" aria-label="סינון לפי קטגוריה"></select></label>
+          <label id="tagFL">תגית<select class="field" id="tagF" aria-label="סינון לפי תגית"></select></label>
+        </div>
+        <div class="btnrow"><button class="btn sm" id="filtClear">נקה את הסינון</button><button class="btn solid sm" id="filtDone">סגור</button></div>
+        <hr class="sep">
+        <div class="btnrow" style="margin-top:0"><button class="btn sm" data-act="undo">ביטול פעולה</button><button class="btn sm" id="copyTsv">העתק לאקסל</button><button class="btn sm" data-act="bulktag"><svg class="ic"><use href="#i-tag"/></svg>תיוג לפי תאריכים</button></div>
+      </div>
+      <div class="fchips" id="fchips"></div>
+      <div class="tools">
+        <button class="btn solid sm" id="addRow" hidden>שורה חדשה</button>
+        <span class="tsum" id="tsum"></span>
+      </div>
+      <div id="txList"></div>
+      <div class="sheet" id="txGrid" hidden><div class="scroll"><table id="tbl">
+        <thead><tr>
+          <th data-s="d"><button>תאריך</button></th>
+          <th data-s="n"><button>תיאור</button></th>
+          <th data-s="c"><button>קטגוריה</button></th>
+          <th data-s="a" style="text-align:end"><button>סכום</button></th>
+          <th>הערה</th><th>תמונה</th><th></th>
+        </tr></thead>
+        <tbody id="tb"></tbody>
+      </table></div></div>
+    </div>
+  </section>
+
+  <section class="view" data-view="budget" hidden>
+    <div class="pad grid2">
+      <div class="card span2 piecard">
+        <div class="ch">
+          <h2>העוגה של החודש</h2>
+          <div class="seg" id="pieMode" role="group" aria-label="מה העוגה מראה">
+            <button type="button" data-v="plan" aria-pressed="true">התקציב</button>
+            <button type="button" data-v="spent" aria-pressed="false">מה שיצא</button>
+          </div>
+        </div>
+        <p class="hint" id="pieHint"></p>
+        <div class="piewrap">
+          <div class="piebox">
+            <svg id="budPie" class="pie" viewBox="0 0 200 200" aria-hidden="true"></svg>
+            <div class="piecen" id="budPieCen" aria-hidden="true"></div>
+          </div>
+          <ul class="pielist" id="budPieList"></ul>
+        </div>
+      </div>
+      <div class="card span2">
+        <div class="ch">
+          <h2>כמה לכל דבר</h2>
+          <div class="seg" id="budMode" role="group" aria-label="איך נקבע התקציב">
+            <button type="button" data-v="pct" aria-pressed="true">לפי משכורת</button>
+            <button type="button" data-v="fix" aria-pressed="false">אני קובע</button>
+          </div>
+        </div>
+        <p class="hint" id="pctSum"></p>
+        <div class="sheet"><table class="set"><thead><tr><th>צבע</th><th>הוצאה</th><th>סוג</th><th style="text-align:end" id="thAlloc">% מהמשכורת</th><th style="text-align:end" id="thPlan">תקציב</th><th style="text-align:end" id="thLeft">בפועל</th><th></th></tr></thead><tbody id="setE"></tbody></table></div>
+        <div class="srow"><span></span><button class="btn sm" id="addE">+ קטגוריית הוצאה</button></div>
+      </div>
+      <div class="card span2">
+        <div class="ch"><h2>הוצאות והכנסות קבועות</h2><button class="btn solid sm" id="recAdd"><svg class="ic"><use href="#i-plus"/></svg>הוספה</button></div>
+        <p class="hint">שכר דירה, סלולר, ביטוח, מנויים או משכורת קבועה. הן נכנסות לבד בכל חודש ביום שבחרת, ונכללות בצפי לסוף החודש.</p>
+        <div id="recList"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" data-view="import" hidden>
+    <div class="pad stack">
+      <div class="card">
+        <h2>ייבוא מאקסל, שיטס או קובץ בנק</h2>
+        <p class="hint">קבצי Excel ‏(xlsx, xls), CSV וגם PDF של דף חשבון. מגוגל שיטס: קובץ ← הורדה ← Microsoft Excel. PDF שהוא צילום בלי טקסט לא נקרא.</p>
+        <p class="hint"><b>פירוט max ועו״ש Pepper מזוהים לבד.</b> בוחרים את שני הקבצים יחד, ואני מפרק כל חיוב חודשי לעסקאות, מדלג על כפילויות, מזהה זיכויים, העברות בין החשבונות שלך, חיסכון והשקעות, ושומר את היתרה לבדיקה.</p>
+        <label class="drop" for="impFile" id="drop"><svg class="ic"><use href="#i-import"/></svg><b>בחר קובץ או כמה קבצים</b><small>או גרור אותם לכאן</small></label>
+        <input type="file" id="impFile" multiple accept=".xlsx,.xls,.csv,.tsv,.pdf,text/csv,application/pdf,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel" hidden>
+        <p class="err" id="impErr"></p>
+      </div>
+      <div class="card" id="impBody" hidden></div>
+    </div>
+  </section>
+
+  <section class="view" data-view="sync" hidden>
+    <div class="pad stack" id="syncBody"></div>
+  </section>
+
+  <section class="view" data-view="reports" hidden>
+    <div class="pad grid2" id="repBody"></div>
+  </section>
+
+  <section class="view" data-view="bank" hidden>
+    <div class="pad grid2" id="bankBody"></div>
+  </section>
+
+  <section class="view" data-view="docs" hidden>
+    <div class="pad stack" id="docsBody"></div>
+  </section>
+
+  <section class="view" data-view="msgs" hidden>
+    <div class="pad chatpad">
+      <div class="note" id="msgUpd" hidden></div>
+      <div id="chat" class="chat" aria-live="polite"></div>
+    </div>
+    <form class="composer" id="msgF">
+      <input class="field" id="meIn" maxlength="40" placeholder="איך קוראים לך?" aria-label="השם שלך" hidden>
+      <div class="crow"><textarea class="field" id="msgIn" rows="1" maxlength="2000" placeholder="כתוב הודעה…" aria-label="הודעה"></textarea><button class="send" type="submit" aria-label="שליחה"><svg class="ic"><use href="#i-send"/></svg></button></div>
+    </form>
+  </section>
+
+  <section class="view" data-view="album" hidden>
+    <div class="pad stack">
+      <div class="note" id="albUpd" hidden></div>
+      <div class="card">
+        <div class="ch"><h2>התמונות שלי</h2><span class="hint" style="margin:0" id="albCount"></span></div>
+        <p class="hint">התמונות מתחלפות ברקע של האפליקציה. הן נשמרות רק במכשיר הזה, לא עוברות לגיליון ולא נשלחות לאף אחד.</p>
+        <div class="btnrow" style="margin:0 0 14px"><button class="btn solid" id="albAdd"><svg class="ic"><use href="#i-plus"/></svg>הוסף תמונות</button></div>
+        <input type="file" id="albFile" accept="image/*" multiple hidden>
+        <div class="agrid" id="agrid"></div>
+      </div>
+      <div class="card">
+        <h2>תמונות ברקע</h2>
+        <div class="gset">
+          <label>איפה להציג<select class="field" id="bgMode"><option value="hero">בראש המסך הראשי</option><option value="app">ברקע של כל האפליקציה</option><option value="off">לא להציג</option></select></label>
+          <label>החלפת תמונה כל<select class="field" id="bgInt"><option value="6">6 שניות</option><option value="10">10 שניות</option><option value="20">20 שניות</option><option value="60">דקה</option></select></label>
+        </div>
+        <p class="hint" style="margin:0">ההגדרה שמורה במכשיר הזה. כל אחד יכול לבחור אחרת אצלו.</p>
+      </div>
+      <details class="card">
+        <summary><h2 style="display:inline">שומר מסך</h2> <span class="hint">לא חובה</span></summary>
+        <div class="btnrow" style="margin:12px 0"><button class="btn green sm" data-act="ss"><svg class="ic"><use href="#i-play"/></svg>הפעל עכשיו</button></div>
+        <div class="gset">
+          <label>החלפת תמונה כל<select class="field" id="ssInt"><option value="5">5 שניות</option><option value="8">8 שניות</option><option value="15">15 שניות</option><option value="30">30 שניות</option><option value="60">דקה</option></select></label>
+          <label>הפעלה אוטומטית כשלא נוגעים<select class="field" id="ssIdle"><option value="0">כבוי</option><option value="1">אחרי דקה</option><option value="2">אחרי 2 דקות</option><option value="5">אחרי 5 דקות</option></select></label>
+        </div>
+        <label class="chk"><input type="checkbox" id="ssInfo">להציג גם שעה ויתרה חודשית</label>
+        <p class="hint">תמונות במסך מלא עם שעה, למשל לטאבלט שעומד במטבח. בזמן שהוא פועל המסך נשאר דלוק.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="view" data-view="backup" hidden>
+    <div class="pad grid2">
+      <div class="card">
+        <h2>גיבוי</h2>
+        <p class="hint">קובץ אחד עם כל התנועות והקטגוריות. שומרים אותו ב"קבצים", בדרייב או שולחים לעצמך.</p>
+        <div class="btnrow"><button class="btn solid" id="bkDown">הורד קובץ גיבוי</button><label class="btn" for="bkFile">שחזר מגיבוי</label></div>
+        <input type="file" id="bkFile" accept=".json,application/json" hidden>
+      </div>
+      <div class="card">
+        <h2>ייצוא לאקסל</h2>
+        <p class="hint">קובץ Excel עם גיליון תנועות, קטגוריות וסיכום חודשי. נפתח גם בגוגל שיטס ובנאמברס.</p>
+        <div class="btnrow"><button class="btn solid" id="xlsxDown">הורד קובץ Excel</button><button class="btn" id="csvDown">הורד CSV</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" data-view="settings" hidden>
+    <div class="pad stack setl">
+      <p class="appver" data-build="77"></p>
+      <div class="card">
+        <div class="ssb">
+          <h2>כלים</h2>
+          <p class="hint">דברים שצריך לפעמים, לא בכל יום.</p>
+          <nav class="setnav" aria-label="כלים">
+            <a href="#sync"><b>סנכרון משותף</b><small>גיליון, קוד הצטרפות ושותפים</small></a>
+            <a href="#import"><b>ייבוא</b><small>אקסל, גוגל שיטס או קובץ מהבנק</small></a>
+            <a href="#backup"><b>גיבוי וייצוא</b><small>שמירה לקובץ, Excel או CSV</small></a>
+            <a href="#msgs"><b>הודעות</b><small>בין מי שמחובר לחשבון</small><span class="cnt" data-unread hidden></span></a>
+            <a href="#album"><b>תמונות ורקע</b><small>אלבום, רקע ושומר מסך</small></a>
+            <a href="#docs"><b>קבלות ללקוחות</b><small>קבלה לעוסק פטור, בלי מע״מ</small></a>
+          </nav>
+        </div>
+      </div>
+      <p class="slabel">חשבון</p>
+      <details class="card ssec" id="s-prof"><summary><span><b>פרופיל</b><small>שם החשבון, השם שלך ותמונה</small></span></summary>
+        <div class="ssb">
+        <div class="prof">
+          <button class="avatar" id="pAvatar" aria-label="החלפת תמונה"><img alt="" hidden><span>₪</span></button>
+          <div class="btnrow" style="margin:0"><button class="btn sm" id="pPhoto">בחר תמונה</button><button class="btn sm danger" id="pPhotoDel" hidden>הסר</button></div>
+        </div>
+        <input type="file" id="pFile" accept="image/*" hidden>
+        <label class="lbl" for="pName">שם החשבון, במקום "הכסף שלי"</label>
+        <input class="field" id="pName" maxlength="40" placeholder="למשל: טליה ואלעד">
+        <p class="hint" style="margin-top:8px">מופיע בראש האפליקציה, בתפריט ובשומר המסך, ועובר לכל מי שמחובר לחשבון.</p>
+        <label class="lbl" for="pMe" style="margin-top:14px;display:block">השם שלי במכשיר הזה</label>
+        <input class="field" id="pMe" maxlength="40" placeholder="למשל: טליה">
+        <p class="hint" style="margin-top:8px">מופיע ליד ההודעות והתמונות שאתה מוסיף. תמונת הפרופיל נשמרת רק במכשיר הזה.</p>
+      </div>
+      </details>
+      <details class="card ssec" id="s-goal"><summary><span><b>יעד חיסכון והתראות</b><small>יעד חודשי ומתי להתריע על תקציב</small></span></summary>
+        <div class="ssb">
+        <div class="gset">
+          <label><span id="goalLbl">יעד חיסכון החודש, בש״ח</span><input class="field" id="goalIn" type="number" min="0" step="50" inputmode="numeric"></label>
+          <label>להתריע מ־% מהתקציב<input class="field" id="apIn" type="number" min="50" max="100" step="5" inputmode="numeric"></label>
+        </div>
+        <p class="hint" id="goalHint">היעד הוא התקציב של קטגוריית החיסכון. התראה קופצת כשקטגוריה מגיעה לאחוז הזה מהתקציב שלה, וכשהיא חורגת.</p>
+      </div>
+      </details>
+      <p class="slabel">קטגוריות</p>
+      <details class="card ssec" id="s-inc"><summary><span><b>קטגוריות הכנסה</b><small>איזו הכנסה נכנסת לחלוקת המשכורת</small></span></summary>
+        <div class="ssb">
+        <p class="hint">הכנסה מסומנת נספרת כמשכורת. במצב «לפי משכורת» ממנה נגזר התקציב. במצב «אני קובע» התקציב הוא הסכום שכתבת לכל קטגוריה.</p>
+        <div class="sheet"><table class="set"><thead><tr><th>צבע</th><th>הכנסה</th><th>סוג</th><th>נכנסת לחלוקה</th><th></th></tr></thead><tbody id="setI"></tbody></table></div>
+        <div class="srow"><span></span><button class="btn sm" id="addI">+ קטגוריית הכנסה</button></div>
+      </div>
+      </details>
+      <details class="card ssec" id="s-trf"><summary><span><b>העברות בין החשבונות שלך</b><small>מה לא נספר בהכנסות ובהוצאות</small></span></summary>
+        <div class="ssb">
+        <p class="hint">כסף שעובר מחשבון שלך לחשבון אחר שלך, לכרטיס נטען או לארנק. לא נספר בהכנסות ובהוצאות. "חיסכון והשקעות" נספר כחיסכון, ומשיכה ממנו מקטינה אותו. אפשר לשנות לכל קטגוריה את הסוג.</p>
+        <div class="sheet"><table class="set"><thead><tr><th>צבע</th><th>שם</th><th>סוג</th><th style="text-align:end">יצא החודש</th><th style="text-align:end">נכנס החודש</th><th></th></tr></thead><tbody id="setT"></tbody></table></div>
+        <div class="srow"><span></span><button class="btn sm" id="addT">+ קטגוריית העברה</button></div>
+      </div>
+      </details>
+      <details class="card ssec" id="s-rules"><summary><span><b>כללי קטגוריות</b><small>איזה בית עסק הולך לאיזו קטגוריה</small></span></summary>
+        <div class="ssb" id="rulesCard"></div>
+      </details>
+      <p class="slabel">התראות וחיבורים</p>
+      <details class="card ssec" id="s-bank"><summary><span><b>כרטיס אשראי</b><small>יום החיוב והתראה לפני מינוס</small></span></summary>
+        <div class="ssb" id="setBank"></div>
+      </details>
+      <details class="card ssec" id="s-ib"><summary><span><b>תיק השקעות: אינטראקטיב</b><small>לא חובה · למי שיש חשבון שם</small></span></summary>
+        <div class="ssb" id="setIb"></div>
+      </details>
+      <details class="card ssec" id="s-push"><summary><span><b>התראות בטלפון</b><small>מה להודיע ומתי</small></span></summary><div class="ssb" data-sdyn="push"></div></details>
+      <details class="card ssec" id="s-auto"><summary><span><b>חיובים נכנסים לבד</b><small>הודעות מהבנק ומהאשראי</small></span></summary><div class="ssb" data-sdyn="auto"></div></details>
+      <p class="slabel">המכשיר</p>
+      <details class="card ssec" id="s-siri"><summary><span><b>הוספה בקול עם סירי</b><small>"היי סירי, הוסף הוצאה"</small></span></summary><div class="ssb" data-sdyn="siri"></div></details>
+      <details class="card ssec" id="s-widget"><summary><span><b>וידג׳ט למסך הבית</b><small>"נשארו לך" על מסך הבית</small></span></summary><div class="ssb" data-sdyn="widget"></div></details>
+      <details class="card ssec" id="s-lock"><summary><span><b>נעילה</b><small>זיהוי או קוד</small></span></summary><div class="ssb" id="lockCard"></div></details>
+      <details class="card ssec" id="s-inst"><summary><span><b>התקנה כאפליקציה</b><small>אייפון, אנדרואיד ומחשב</small></span></summary>
+        <div class="ssb">
+        <p class="hint">אם עדיין לא מותקנת, מופיע כפתור למטה. לוחצים עליו והטלפון או המחשב מסיימים את ההתקנה. באייפון אין כפתור כזה: לוחצים על השיתוף, ואז «הוסף למסך הבית».</p>
+      </div>
+      </details>
+      <p class="slabel">מתקדם</p>
+      <details class="card ssec" id="s-reset"><summary><span><b>איפוס</b><small>מחיקת תנועות או כל הנתונים</small></span></summary>
+        <div class="ssb">
+        <p class="hint">מחיקת כל התנועות והחזרת הקטגוריות לברירת המחדל. אם הסנכרון פעיל, זה מוחק גם מהגיליון המשותף.</p>
+        <div class="btnrow"><button class="btn danger sm" data-act="wipe-tx">מחק רק את התנועות</button><button class="btn danger sm" data-act="wipe">מחק את כל הנתונים</button></div>
+        <p class="hint">"מחק רק את התנועות" משאיר את הקטגוריות, התקציבים, הקבועות ומה שהאפליקציה למדה מהתיקונים שלך.</p>
+      </div>
+      </details>
+    </div>
+  </section>
+</div>
+
+<nav class="tabbar" aria-label="ניווט ראשי">
+  <a href="#home" data-nav="home"><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg><span>סקירה</span></a>
+  <a href="#tx" data-nav="tx"><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><span>תנועות</span></a>
+  <span aria-hidden="true"></span>
+  <a href="#budget" data-nav="budget"><svg class="ic" aria-hidden="true"><use href="#i-pie"/></svg><span>תקציב</span></a>
+  <button id="moreBtn" class="tmsg" aria-label="עוד: תפריט נוסף" aria-controls="drawer" aria-expanded="false"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg><span>עוד</span><b class="cnt" data-unread hidden></b></button>
+</nav>
+<button class="fab" id="fab" aria-label="הוספה" aria-expanded="false" aria-controls="speed"><svg class="ic"><use href="#i-plus"/></svg></button>
+<div class="speed" id="speed" hidden>
+  <button data-act="salary"><span class="sic"><svg class="ic"><use href="#i-wallet"/></svg></span>משכורת וחלוקה</button>
+  <button data-act="inc"><span class="sic"><svg class="ic"><use href="#i-plus"/></svg></span>הכנסה</button>
+  <button data-act="exp"><span class="sic"><svg class="ic"><use href="#i-minus"/></svg></span>הוצאה</button>
+</div>
+
+<dialog id="dTx"><form id="txF">
+  <div class="grab"></div>
+  <div class="dh"><h2 id="txTitle">הוצאה חדשה</h2><button type="button" class="icon" data-close aria-label="סגירה"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <div class="db">
+    <div class="seg full seg4" id="txSeg"><button type="button" data-v="exp" aria-pressed="true">הוצאה</button><button type="button" data-v="inc" aria-pressed="false">הכנסה</button><button type="button" data-v="ref" aria-pressed="false">זיכוי</button><button type="button" data-v="tr" aria-pressed="false">העברה</button></div>
+    <p class="hint" id="txHint" hidden style="margin:-4px 0 0"></p>
+    <div class="seg full" id="txDir" hidden><button type="button" data-v="exp" aria-pressed="true">יצא מהחשבון</button><button type="button" data-v="inc" aria-pressed="false">נכנס לחשבון</button></div>
+    <label>סכום בש״ח<input class="field bigin" id="txA" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0"></label>
+    <div><div class="lbl">קטגוריה</div><div class="chips" id="txC"></div></div>
+    <div class="row2">
+      <label>תאריך<input class="field" id="txD" type="date"></label>
+      <label>תיאור<input class="field" id="txN" maxlength="120" placeholder="למשל: סופר"></label>
+    </div>
+    <label>חשבון<select class="field" id="txAc"><option value="">לא צוין</option><option value="card">כרטיס אשראי</option><option value="bank">חשבון הבנק</option><option value="cash">מזומן</option></select></label>
+    <div><div class="lbl">תגיות</div><div class="tags" id="txTags"></div><input class="field" id="txTagIn" list="tagList" maxlength="30" placeholder="למשל: טיול תאילנד. Enter כדי להוסיף" aria-label="תגית חדשה"><datalist id="tagList"></datalist></div>
+    <label class="chk" id="txRecL"><input type="checkbox" id="txRec">חוזרת כל חודש באותו יום</label>
+    <details class="spw" id="txSpW"><summary><b>חלוקה עם חברים</b> <span class="hint" id="txSpS"></span></summary>
+      <p class="hint" style="margin:6px 0">הסכום המלא נרשם כהוצאה שלך. כשמישהו מחזיר (למשל בביט), מקשרים את ההעברה וההוצאה קטנה בהתאם.</p>
+      <div id="txSp"></div>
+      <div class="sprow"><input class="field" id="txSpN" list="peopleList" maxlength="30" placeholder="שם" aria-label="שם החבר"><input class="field" id="txSpA" type="number" inputmode="decimal" min="0" step="0.01" placeholder="כמה הוא חייב" aria-label="סכום"><button type="button" class="btn sm" id="txSpAdd">הוסף</button></div>
+      <datalist id="peopleList"></datalist>
+      <div class="btnrow" style="margin:8px 0 0"><button type="button" class="btn sm" id="txSpEq">חלק שווה בשווה</button></div>
+    </details>
+    <label>הערה<textarea class="field" id="txO" rows="2" maxlength="500" placeholder="למשל: מתנה ליום ההולדת של אמא, לבקש החזר מהעבודה"></textarea></label>
+    <div hidden>
+      <div class="lbl">קבלה או תמונה</div>
+      <button type="button" class="picadd" id="txPicBtn"><svg class="ic"><use href="#i-cam"/></svg>צלם או בחר תמונה</button>
+      <figure class="picf" id="txPicFig" hidden><img id="txPicImg" alt="התמונה המצורפת"><div class="btnrow" style="margin:0"><button type="button" class="btn sm" id="txPicChg">החלף</button><button type="button" class="btn sm danger" id="txPicDel">הסר</button></div></figure>
+      <input type="file" id="txFile" accept="image/*" hidden>
+    </div>
+    <p class="err" id="txErr"></p>
+  </div>
+  <div class="df"><button class="btn solid" type="submit">שמור</button><button class="btn" type="button" data-close>ביטול</button><button class="btn danger" type="button" id="txDel" hidden>מחק</button></div>
+</form></dialog>
+
+<dialog id="dRec"><form id="recF">
+  <div class="grab"></div>
+  <div class="dh"><h2 id="recT">קבועה חדשה</h2><button type="button" class="icon" data-close aria-label="סגירה"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <div class="db">
+    <div class="seg full" id="recSeg"><button type="button" data-v="exp" aria-pressed="true">הוצאה</button><button type="button" data-v="inc" aria-pressed="false">הכנסה</button></div>
+    <div class="row2"><label>שם<input class="field" id="recN" maxlength="60" placeholder="למשל: שכר דירה"></label><label>סכום בש״ח<input class="field" id="recA" type="number" inputmode="decimal" min="0" step="0.01"></label></div>
+    <label>קטגוריה<select class="field" id="recC"></select></label>
+    <div class="row2"><label>יום בחודש<input class="field" id="recD" type="number" min="1" max="31" inputmode="numeric"></label><label>החל מחודש<input class="field" id="recS" type="month"></label></div>
+    <label class="chk"><input type="checkbox" id="recOn" checked>פעילה</label>
+    <p class="err" id="recErr"></p>
+  </div>
+  <div class="df"><button class="btn solid" type="submit">שמור</button><button class="btn" type="button" data-close>ביטול</button><button class="btn danger" type="button" id="recDel" hidden>מחק</button></div>
+</form></dialog>
+
+<dialog id="dTag"><form id="tagF2">
+  <div class="grab"></div>
+  <div class="dh"><h2>תיוג לפי תאריכים</h2><button type="button" class="icon" data-close aria-label="סגירה"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <div class="db">
+    <p class="hint" style="margin:0">למשל כל ההוצאות בטיול: בוחרים תגית ותאריכים, וכל התנועות בטווח מקבלות אותה.</p>
+    <label>תגית<input class="field" id="btName" list="tagList" maxlength="30" placeholder="למשל: תאילנד 2025"></label>
+    <div class="row2"><label>מתאריך<input class="field" id="btFrom" type="date"></label><label>עד תאריך<input class="field" id="btTo" type="date"></label></div>
+    <label class="chk"><input type="checkbox" id="btExp" checked>רק הוצאות</label>
+    <p class="okt" id="btCount"></p>
+    <p class="err" id="btErr"></p>
+  </div>
+  <div class="df"><button class="btn solid" type="submit">תייג</button><button class="btn" type="button" data-close>ביטול</button><button class="btn danger" type="button" id="btRemove">הסר את התגית מהטווח</button></div>
+</form></dialog>
+
+<dialog id="dSal"><form id="salF">
+  <div class="grab"></div>
+  <div class="dh"><h2>משכורת וחלוקה</h2><button type="button" class="icon" data-close aria-label="סגירה"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <div class="db">
+    <label>סכום נטו שנכנס לחשבון<input class="field bigin" id="salA" type="number" inputmode="decimal" min="0" step="1" placeholder="0"></label>
+    <div class="row2">
+      <label>תאריך<input class="field" id="salD" type="date"></label>
+      <label>סוג הכנסה<select class="field" id="salC"></select></label>
+    </div>
+    <label>תיאור<input class="field" id="salN" maxlength="120"></label>
+    <div>
+      <div class="lbl" id="salSplitLbl">כך היא מתחלקת. האחוזים יישמרו כחלוקה הקבועה.</div>
+      <div id="split"></div>
+      <p class="sumline" id="splitSum"></p>
+    </div>
+    <p class="err" id="salErr"></p>
+  </div>
+  <div class="df"><button class="btn solid" type="submit">שמור משכורת</button><button class="btn" type="button" data-close>ביטול</button></div>
+</form></dialog>
+
+<dialog id="dImg" class="viewer">
+  <div class="dh"><span></span><button type="button" class="icon" data-close aria-label="סגירה"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <img id="viewImg" alt="תמונה">
+</dialog>
+
+<dialog id="dDoc">
+  <div class="paper" id="paper"></div>
+  <div class="btnrow noprint"><button type="button" class="btn solid" id="docShare">שתף</button><button type="button" class="btn" id="docPrint">הדפס</button><button type="button" class="btn danger" id="docVoid">בטל קבלה</button><button type="button" class="btn" data-close>סגור</button></div>
+</dialog>
+
+<dialog id="dAsk">
+  <div class="grab"></div>
+  <div class="dh"><h2 id="askT"></h2></div>
+  <div class="db"><p id="askX" style="margin:0"></p></div>
+  <div class="df"><button class="btn solid" id="askOk">אישור</button><button class="btn" id="askNo">ביטול</button></div>
+</dialog>
+
+<dialog id="dText">
+  <div class="grab"></div>
+  <div class="dh"><h2 id="textT">העתקה</h2><button type="button" class="icon" data-close aria-label="סגירה"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <div class="db"><p id="textX" style="margin:0"></p><textarea class="field code" id="textA" readonly rows="8"></textarea></div>
+  <div class="df"><button class="btn" type="button" data-close>סגור</button></div>
+</dialog>
+
+<dialog id="dPic" class="viewer">
+  <div class="dh"><small id="picBy"></small><button type="button" class="icon" data-close aria-label="סגירה"><svg class="ic"><use href="#i-x"/></svg></button></div>
+  <img id="picImg" alt="">
+  <div class="db picdb"><input class="field" id="picCap" maxlength="200" placeholder="כיתוב לתמונה" aria-label="כיתוב"><div class="btnrow" style="margin:0"><button class="btn green sm" id="picSave">שמור כיתוב</button><button class="btn danger sm" id="picDel">מחק תמונה</button></div></div>
+</dialog>
+
+<div class="ss" id="ss" hidden role="dialog" aria-label="שומר מסך. נגיעה סוגרת">
+  <div class="ssimg" id="ssA"></div><div class="ssimg" id="ssB"></div>
+  <div class="ssshade"></div>
+  <div class="sscap"><div><b id="ssName"></b><span id="ssText"></span></div><div class="ssinfo" id="ssInfoBox"><b id="ssClock"></b><span id="ssDate"></span><small id="ssLine"></small></div></div>
+</div>
+
+<div class="lock" id="lock" hidden role="dialog" aria-modal="true" aria-labelledby="lockT">
+  <div class="lockin">
+    <div class="lockic" id="lockIc"><svg class="ic lockic-lock"><use href="#i-lock"/></svg><svg class="ic lockic-face" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M8 4H6a2 2 0 0 0-2 2v2M16 4h2a2 2 0 0 1 2 2v2M8 20H6a2 2 0 0 1-2-2v-2M16 20h2a2 2 0 0 0 2-2v-2"/><circle cx="9" cy="10" r=".8" fill="currentColor" stroke="none"/><circle cx="15" cy="10" r=".8" fill="currentColor" stroke="none"/><path d="M9 15c.8.8 1.8 1.2 3 1.2s2.2-.4 3-1.2"/></svg></div>
+    <h2 id="lockT">הכסף שלי נעול</h2>
+    <p class="lockface" id="lockFace">Face ID</p>
+    <button class="btn solid" id="lockBio" type="button" hidden>פתח עם Face ID</button>
+    <form id="lockF" class="lockf"><input class="field" id="lockPin" type="password" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="קוד" aria-label="קוד הנעילה"><button class="btn" type="submit">פתח</button></form>
+    <p class="err" id="lockErr"></p>
+    <button class="lnk2" id="lockForgot" type="button">שכחתי את הקוד</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="tmsg"></span><button id="tundo">בטל</button></div>
+
+<script src="app.js?v=77"></script>
+</body>
+</html>
